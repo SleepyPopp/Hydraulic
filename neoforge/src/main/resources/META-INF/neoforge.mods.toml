@@ -17,7 +17,7 @@ config = "hydraulic-neoforge.mixins.json"
 [[dependencies.hydraulic]]
     modId="neoforge"
     type="required"
-    versionRange="[26.3.0.0-beta,)"
+    versionRange="[26.4.0.0-beta,)"
     ordering="NONE"
     side="BOTH"
 
